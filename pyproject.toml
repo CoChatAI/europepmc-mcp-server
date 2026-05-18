@@ -1,0 +1,28 @@
+[project]
+name = "europepmc-mcp-server"
+version = "0.1.0"
+description = "MCP server for Europe PMC — biomedical/life-sciences literature search, references, citations, full-text, and text-mined annotations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "CoChat", email = "hello@cochat.ai" },
+]
+dependencies = [
+    "mcp[cli]>=1.6.0",
+    "httpx>=0.27",
+]
+
+[project.urls]
+Homepage = "https://github.com/CoChatAI/europepmc-mcp-server"
+Issues = "https://github.com/CoChatAI/europepmc-mcp-server/issues"
+
+[project.scripts]
+europepmc-mcp-server = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
